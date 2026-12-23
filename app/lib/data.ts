@@ -50,6 +50,7 @@ export async function fetchLatestInvoices() {
   }
 }
 
+
 export async function fetchCardData() {
   try {
     // You can probably combine these into a single SQL query
